@@ -310,9 +310,12 @@ PRODUCT_PACKAGES += \
     libvmfilexfer \
     libnsp_ipc_cdsp_skel \
     libnspextensioncopyprovider \
+    libnspextensionfrcprovider \
     libnspextensiongenericqnnprovider \
     libqsegnetengine_dsp_skel \
     libsvdsp \
+    libvpp_frc \
+    libvpp_gfrc_networks \
     libvpp_svc_skel \
     sensors.qsh \
     libquasar \
