@@ -499,9 +499,6 @@ PRODUCT_PACKAGES += \
     init.qcom.post_boot \
     init.qcom.svi.off \
     init.qcom.svi \
-    init.qti.kernel.debug-canoe \
-    init.qti.kernel.debug \
-    init.qti.kernel.early_debug \
     init.qti.media \
     init.qti.qcv \
     loadalgo \
