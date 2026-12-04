@@ -505,11 +505,6 @@ PRODUCT_PACKAGES += \
     qwes_cli \
     qwesd \
     sec_nvm \
-    setwlansardsi0 \
-    setwlansardsi1 \
-    setwlansardsi2 \
-    setwlansardsi3 \
-    setwlansardsi4 \
     shsusrd \
     spdaemon \
     sscrpcd \

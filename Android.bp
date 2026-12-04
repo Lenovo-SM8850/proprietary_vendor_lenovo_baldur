@@ -11089,46 +11089,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "setwlansardsi0",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/setwlansardsi0.sh",
-    filename: "setwlansardsi0.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "setwlansardsi1",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/setwlansardsi1.sh",
-    filename: "setwlansardsi1.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "setwlansardsi2",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/setwlansardsi2.sh",
-    filename: "setwlansardsi2.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "setwlansardsi3",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/setwlansardsi3.sh",
-    filename: "setwlansardsi3.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "setwlansardsi4",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/setwlansardsi4.sh",
-    filename: "setwlansardsi4.sh",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "shsusrd",
     owner: "lenovo",
