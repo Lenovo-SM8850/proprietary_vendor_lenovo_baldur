@@ -489,7 +489,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-rust-service-qti \
     android.hardware.powerstats-service.qti \
     android.hardware.security.onekeymint-service-qti \
-    vendor.lenovo.hardware.vibrator_dual-service \
     vendor.qti.MemHal-service \
     vendor.qti.hardware.vibrator.service-lenovo \
     loadalgo \
