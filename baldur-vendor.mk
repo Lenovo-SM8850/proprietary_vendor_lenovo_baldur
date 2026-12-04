@@ -494,10 +494,6 @@ PRODUCT_PACKAGES += \
     vendor.lenovo.hardware.vibrator_dual-service \
     vendor.qti.MemHal-service \
     vendor.qti.hardware.vibrator.service-lenovo \
-    init.qcom.cabl.off \
-    init.qcom.cabl \
-    init.qcom.svi.off \
-    init.qcom.svi \
     loadalgo \
     lowi-server \
     nvram_cc \
@@ -517,11 +513,8 @@ PRODUCT_PACKAGES += \
     shsusrd \
     spdaemon \
     sscrpcd \
-    start_subsys \
-    system_dlkm_modprobe \
     thermal-engine-v2 \
     vendor_cmd_tool \
-    vendor_modprobe \
     wfdhdcphalservice \
     wifi_qos_daemon \
     xtwifi-client
