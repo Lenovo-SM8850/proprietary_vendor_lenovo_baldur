@@ -496,11 +496,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vibrator.service-lenovo \
     init.qcom.cabl.off \
     init.qcom.cabl \
-    init.qcom.post_boot \
     init.qcom.svi.off \
     init.qcom.svi \
-    init.qti.media \
-    init.qti.qcv \
     loadalgo \
     lowi-server \
     nvram_cc \

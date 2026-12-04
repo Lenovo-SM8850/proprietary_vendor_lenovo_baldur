@@ -10770,14 +10770,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qcom.post_boot",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcom.post_boot.sh",
-    filename: "init.qcom.post_boot.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qcom.svi.off",
     owner: "lenovo",
     src: "proprietary/vendor/bin/init.qcom.svi.off.sh",
@@ -10790,22 +10782,6 @@ sh_binary {
     owner: "lenovo",
     src: "proprietary/vendor/bin/init.qcom.svi.sh",
     filename: "init.qcom.svi.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.media",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.media.sh",
-    filename: "init.qti.media.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.qcv",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.qcv.sh",
-    filename: "init.qti.qcv.sh",
     soc_specific: true,
 }
 
