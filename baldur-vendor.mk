@@ -370,7 +370,6 @@ PRODUCT_PACKAGES += \
     sec_nvm \
     shsusrd \
     spdaemon \
-    sscrpcd \
     thermal-engine-v2 \
     wfdhdcphalservice \
     wifi_qos_daemon \
