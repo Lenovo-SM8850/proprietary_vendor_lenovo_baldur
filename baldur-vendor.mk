@@ -297,7 +297,6 @@ PRODUCT_PACKAGES += \
     libchinodehmeutils \
     libclstc_tm \
     libcom.qti.chinodeutils \
-    libdev_speaker \
     libdisp-aba \
     libdisplayqos \
     libdpps \
@@ -329,7 +328,6 @@ PRODUCT_PACKAGES += \
     libsession_voice_config \
     libsiminputgenutil \
     libstream_compress \
-    libstream_pcm \
     libvideooptfeature \
     libvmfilexfer \
     libnsp_ipc_cdsp_skel \
