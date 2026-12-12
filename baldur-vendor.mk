@@ -359,7 +359,6 @@ PRODUCT_PACKAGES += \
     android.hardware.powerstats-service.qti \
     android.hardware.security.onekeymint-service-qti \
     lowi-server \
-    profile_config_service \
     qcc-vendor \
     qseecomd \
     qwes_cli \

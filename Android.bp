@@ -8670,14 +8670,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "profile_config_service",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/profile_config_service.sh",
-    filename: "profile_config_service.sh",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "qcc-vendor",
     owner: "lenovo",
