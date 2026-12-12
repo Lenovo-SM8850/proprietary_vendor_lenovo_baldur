@@ -8283,17 +8283,6 @@ prebuilt_rfsa {
     soc_specific: true,
 }
 
-android_app_import {
-    name: "TimeService",
-    owner: "lenovo",
-    apk: "proprietary/vendor/app/TimeService/TimeService.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "avf_qcvm_manager",
     owner: "lenovo",
