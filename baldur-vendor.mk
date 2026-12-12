@@ -58,7 +58,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/baldur/proprietary/vendor/etc/sensors/config/kaanapali_qmc630x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qmc630x_0.json \
     vendor/lenovo/baldur/proprietary/vendor/etc/sensors/config/kaanapali_stk3acx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_stk3acx_0.json \
     vendor/lenovo/baldur/proprietary/vendor/etc/sensors/config/kaanapali_sx932x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_sx932x_0.json \
-    vendor/lenovo/baldur/proprietary/vendor/etc/sensors/config/kaanapali_tmd3765_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_tmd3765_0.json \
     vendor/lenovo/baldur/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
     vendor/lenovo/baldur/proprietary/vendor/etc/thermal-engine_battery_0.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine_battery_0.conf \
     vendor/lenovo/baldur/proprietary/vendor/etc/thermal-engine_battery_1.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine_battery_1.conf \
