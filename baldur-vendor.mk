@@ -320,7 +320,6 @@ PRODUCT_PACKAGES += \
     libqfdservice \
     libqll \
     libqllengine \
-    libqpt \
     libqsegnet \
     libqwes \
     libsdmextension \
