@@ -358,7 +358,6 @@ PRODUCT_PACKAGES += \
     qwes_cli \
     qwesd \
     sec_nvm \
-    shsusrd \
     spdaemon \
     thermal-engine-v2 \
     wfdhdcphalservice \
