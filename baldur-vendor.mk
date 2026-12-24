@@ -365,5 +365,4 @@ PRODUCT_PACKAGES += \
     spdaemon \
     thermal-engine-v2 \
     wfdhdcphalservice \
-    wifi_qos_daemon \
-    xtwifi-client
+    wifi_qos_daemon
