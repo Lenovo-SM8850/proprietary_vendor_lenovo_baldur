@@ -41,7 +41,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/baldur/proprietary/vendor/etc/perf/perfboostsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfboostsconfig.xml \
     vendor/lenovo/baldur/proprietary/vendor/etc/perf/qapeboostsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/qapeboostsconfig.xml \
     vendor/lenovo/baldur/proprietary/vendor/etc/perf/targetconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetconfig.xml \
-    vendor/lenovo/baldur/proprietary/vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/noRil/apq_excluded_telephony_features.xml \
     vendor/lenovo/baldur/proprietary/vendor/etc/pwr/GamePowerOptFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/GamePowerOptFeature.xml \
     vendor/lenovo/baldur/proprietary/vendor/etc/pwr/PSMPowerOptFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/PSMPowerOptFeature.xml \
     vendor/lenovo/baldur/proprietary/vendor/etc/qcvm_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/qcvm_config.json \
@@ -83,9 +82,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/baldur/proprietary/vendor/firmware/9_flicker_green.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/9_flicker_green.bin \
     vendor/lenovo/baldur/proprietary/vendor/firmware/9_flicker_orange.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/9_flicker_orange.bin \
     vendor/lenovo/baldur/proprietary/vendor/firmware/9_flicker_red.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/9_flicker_red.bin \
-    vendor/lenovo/baldur/proprietary/vendor/firmware/CAMERA_ICP.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.elf \
     vendor/lenovo/baldur/proprietary/vendor/firmware/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mbn \
-    vendor/lenovo/baldur/proprietary/vendor/firmware/CAMERA_ICP_1.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.elf \
     vendor/lenovo/baldur/proprietary/vendor/firmware/CAMERA_ICP_1.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.mbn \
     vendor/lenovo/baldur/proprietary/vendor/firmware/arcface_ta.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b00 \
     vendor/lenovo/baldur/proprietary/vendor/firmware/arcface_ta.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b01 \
@@ -101,9 +98,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/baldur/proprietary/vendor/firmware/gen80200_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_zap.mbn \
     vendor/lenovo/baldur/proprietary/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts_fw.bin \
     vendor/lenovo/baldur/proprietary/vendor/firmware/novatek_ts_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts_mp.bin \
-    vendor/lenovo/baldur/proprietary/vendor/firmware/vpu40_1v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_1v.mbn \
     vendor/lenovo/baldur/proprietary/vendor/firmware/vpu40_2v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v.mbn \
-    vendor/lenovo/baldur/proprietary/vendor/firmware/vpu40_2v_v1.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v_v1.mbn \
     vendor/lenovo/baldur/proprietary/vendor/lib64/camera/com.qti.sensormodule.gc08a8_sunwin_front.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.gc08a8_sunwin_front.bin \
     vendor/lenovo/baldur/proprietary/vendor/lib64/camera/com.qti.sensormodule.s5kjns_qtech_main.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.s5kjns_qtech_main.bin \
     vendor/lenovo/baldur/proprietary/vendor/lib64/camera/com.qti.tuned.default.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.default.canoe.bin \
@@ -260,7 +255,6 @@ PRODUCT_PACKAGES += \
     libQnnHtp \
     libQnnHtpPrepare \
     libQnnHtpV81Stub \
-    libQnnNetRunDirectV81Skel \
     libQshSession \
     libbitmlenginev2 \
     libcamerabuffer \
@@ -329,7 +323,6 @@ PRODUCT_PACKAGES += \
     libnsp_ipc_cdsp_skel \
     libnspextensioncopyprovider \
     libnspextensiongenericqnnprovider \
-    libnspextensionsuperresolutionprovider \
     libqsegnetengine_dsp_skel \
     libsvdsp \
     libvpp_svc_skel \
