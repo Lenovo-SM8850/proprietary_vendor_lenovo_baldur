@@ -353,5 +353,4 @@ PRODUCT_PACKAGES += \
     sec_nvm \
     spdaemon \
     thermal-engine-v2 \
-    wfdhdcphalservice \
-    wifi_qos_daemon
+    wfdhdcphalservice
