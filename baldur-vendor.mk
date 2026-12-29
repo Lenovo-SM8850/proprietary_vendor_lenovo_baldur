@@ -313,8 +313,6 @@ PRODUCT_PACKAGES += \
     libqsegnet \
     libqwes \
     libsdmextension \
-    libsession_compress_config \
-    libsession_voice_config \
     libsiminputgenutil \
     libstream_compress \
     libvideooptfeature \
