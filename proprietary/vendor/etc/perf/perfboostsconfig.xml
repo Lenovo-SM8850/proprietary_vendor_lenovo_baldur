@@ -658,7 +658,7 @@
                 Id="0x00001098" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="120"
                 Resources="0x42834000, 1, 0x41C0C000, 0" />
         <Config
-                Id="0x00001098" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="144"
+                Id="0x00001098" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="144, 165"
                 Resources="0x42834000, 1, 0x41C0C000, 0" />
         <Config
                 Id="0x00001098" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="180"
@@ -679,7 +679,7 @@
                 Id="0x00001099" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="120"
                 Resources="0x42834000, 1" />
         <Config
-                Id="0x00001099" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="144"
+                Id="0x00001099" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="144, 165"
                 Resources="0x42834000, 1" />
         <Config
                 Id="0x00001099" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="180"
@@ -700,7 +700,7 @@
                 Id="0x0000109A" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="120"
                 Resources="0x41C0C000, 0" />
         <Config
-                Id="0x0000109A" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="144"
+                Id="0x0000109A" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="144, 165"
                 Resources="0x41C0C000, 0" />
         <Config
                 Id="0x0000109A" Type="0" Enable="true" Target="canoe,alor_interposer,alor,whale" Timeout="2000" Fps="180"
@@ -728,7 +728,7 @@
                 Id="0x00001097" Type="0" Enable="true" Timeout="5000" Target="canoe,alor_interposer,alor,whale" Fps="120"
                 Resources="0x40800000, 1500, 0x42804000, 5" />
         <Config
-                Id="0x00001097" Type="0" Enable="true" Timeout="5000" Target="canoe,alor_interposer,alor,whale" Fps="144"
+                Id="0x00001097" Type="0" Enable="true" Timeout="5000" Target="canoe,alor_interposer,alor,whale" Fps="144, 165"
                 Resources="0x40800000, 1500, 0x42804000, 5" />
 
         <Config
@@ -746,7 +746,7 @@
                 Resources="0x40800000, 500" />
 
         <Config
-                Id="0x000010A8" Type="0" Enable="true" Timeout="5000" Target="canoe,alor_interposer,alor,whale" Fps="120, 144, 180, 240"
+                Id="0x000010A8" Type="0" Enable="true" Timeout="5000" Target="canoe,alor_interposer,alor,whale" Fps="120, 144, 165, 180, 240"
                 Resources="0x40800000, 1500" />
 
     <!-- Silky_Scrolls_Lite: Scroll Boost (default)-->
@@ -800,7 +800,7 @@
                        0x40C74000, 0xFF, 0x40408000, 0x63, 0x43C74000, 0x0023000A, 0x43C78000, 0x0023000A, 0x43C7C000, 0x0023000A, 0x43C80000, 0x0023000A,
                        0x6081C000, 2, 2611200, 80" />
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="canoe,alor_interposer,whale" Fps="120, 144, 180, 240"
+            Id="0x00001080" Type="1" Enable="true" Target="canoe,alor_interposer,whale" Fps="120, 144, 165, 180, 240"
             Resources="0x40C00000, 0x2, 0x41000000, 6, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1300000, 0x4080C200, 1300000,
                        0x40808000, 600000, 0x40808200, 800000,
@@ -840,7 +840,7 @@
                        0x41848000, 0xE3C88 , 0x41000000, 6, 0x41000200, 1, 0x40C78000, 51, 0x40C7C000, 35" />
 
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="alor" Fps="120, 144, 180, 240"
+            Id="0x00001080" Type="1" Enable="true" Target="alor" Fps="120, 144, 165, 180, 240"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 2361600, 0x40808000, 2016000, 0x40814000, 1036800,
                        0x4080C200, 1651200, 0x40808200, 1248000, 0x40814200, 806400,
                        0x40C00000, 2, 0x43480000, 0xC9900, 0x40C74000, 0xFC, 0x40408000, 0x27,
@@ -892,7 +892,7 @@
                        0x41000200, 1,
                        0x6081C000, 2, 2611200, 80" />
         <Config
-            Id="0x00001080" Type="2" Enable="true" Target="canoe,alor_interposer,whale" Fps="120, 144, 180, 240"
+            Id="0x00001080" Type="2" Enable="true" Target="canoe,alor_interposer,whale" Fps="120, 144, 165, 180, 240"
             Resources="0x40C00000, 0x2, 0x41000000, 6, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000,
                        0x40808000, 600000, 0x40808200, 800000,
@@ -927,7 +927,7 @@
                       0x41000000, 6, 0x41000200, 0, 0x40C78000, 51, 0x40C7C000, 35" />
 
        <Config
-           Id="0x00001080" Type="2" Enable="true" Target="alor" Fps="120, 144, 180, 240"
+           Id="0x00001080" Type="2" Enable="true" Target="alor" Fps="120, 144, 165, 180, 240"
            Resources="0x4303C000, 0xA6428, 0x4080C000, 2016000, 0x40808000, 1555200, 0x40814000, 1036800,
                       0x4080C200, 1651200, 0x40808200, 806400,
                       0x40C00000, 2, 0x43480000, 0xC9900,
@@ -971,7 +971,7 @@
                        0x41000200, 1,
                        0x6081C000, 2, 2611200, 80"/>
         <Config
-            Id="0x00001080" Type="3" Enable="true" Target="canoe,alor_interposer,whale" Fps="120, 144, 180, 240"
+            Id="0x00001080" Type="3" Enable="true" Target="canoe,alor_interposer,whale" Fps="120, 144, 165, 180, 240"
             Resources="0x40C00000, 0x2, 0x41000000, 4, 0x40C78000, 0, 0x40C7C000, 0, 0x40CAC000,0x1E,
                        0x40800000, 0x47E,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 
@@ -1002,7 +1002,7 @@
                       0x41848000, 0xE3C88 ,
                       0x41000000, 4, 0x41000200, 0, 0x40C78000, 51, 0x40C7C000, 35" />
        <Config
-           Id="0x00001080" Type="3" Enable="true" Target="alor" Fps="120, 144, 180, 240"
+           Id="0x00001080" Type="3" Enable="true" Target="alor" Fps="120, 144, 165, 180, 240"
            Resources="0x40C00000, 2, 0x4080C000, 1747200, 0x40808000, 1228800, 0x40814000, 902400,
                       0x4080C200, 1651200, 0x40808200, 806400,
                       0x41848000, 0xE3C88, 0x41000000, 4, 0x41000200, 0, 0x40C78000, 51,
@@ -1052,7 +1052,7 @@
 
         <!-- Type 1 Heavy pre-fling : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x000010A6" Type="1" Enable="true" Timeout="100" Target="canoe,alor_interposer,whale" Fps="90, 120, 144, 180, 240"
+            Id="0x000010A6" Type="1" Enable="true" Timeout="100" Target="canoe,alor_interposer,whale" Fps="90, 120, 144, 165, 180, 240"
             Resources="0x40C00000, 0x2, 0x41000000, 6, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1300000, 0x4080C200, 1300000,
                        0x40808000, 600000, 0x40808200, 800000,
@@ -1088,7 +1088,7 @@
                       0x40C00000, 2, 0x41000000, 6, 0x41000200, 1 ,0x40C78000, 51, 0x40C7C000, 35,
                       0x43480000, 0xC9900, 0x40C74000, 0xFC, 0x40408000, 0x27, 0x41848000, 0xE3C88" />
        <Config
-           Id="0x000010A6" Type="1" Enable="true" Timeout="100" Target="alor" Fps="120, 144, 180, 240"
+           Id="0x000010A6" Type="1" Enable="true" Timeout="100" Target="alor" Fps="120, 144, 165, 180, 240"
            Resources="0x4303C000, 0xA6428, 0x4080C000, 2361600, 0x40808000, 1824000, 0x40814000, 1036800,
                       0x4080C200, 1651200, 0x40808200, 1248000, 0x40814200, 806400,
                       0x40C00000, 2, 0x41000000, 6, 0x41000200, 1 , 0x40C78000, 51, 0x40C7C000, 35,
@@ -1130,7 +1130,7 @@
 
         <!-- Type 2 Medium pre-fling : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x000010A6" Type="2" Enable="true" Timeout="100" Target="canoe,alor_interposer,whale" Fps="90, 120, 144, 180, 240"
+            Id="0x000010A6" Type="2" Enable="true" Timeout="100" Target="canoe,alor_interposer,whale" Fps="90, 120, 144, 165, 180, 240"
             Resources="0x40C00000, 0x2, 0x41000000, 6, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000,
                        0x40808000, 600000, 0x40808200, 800000,
@@ -1162,7 +1162,7 @@
                       0x43480000, 0xC9900,
                       0x40C74000, 0xFC, 0x40408000, 0x27, 0x41848000, 0xE3C88" />
        <Config
-           Id="0x000010A6" Type="2" Enable="true" Timeout="100" Target="alor" Fps="120, 144, 180, 240"
+           Id="0x000010A6" Type="2" Enable="true" Timeout="100" Target="alor" Fps="120, 144, 165, 180, 240"
            Resources="0x4303C000, 0xA6428, 0x4080C000, 2016000, 0x40808000, 1555200, 0x40814000, 1036800,
                       0x40C00000, 2, 0x41000000, 6, 0x41000200, 0, 0x40C78000, 51, 0x40C7C000, 35,
                       0x43480000, 0xC9900,
@@ -1198,7 +1198,7 @@
 
         <!-- Type 3 Light pre-fling : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x000010A6" Type="3" Enable="true" Timeout="100" Target="canoe,alor_interposer,whale" Fps="90, 120, 144, 180, 240"
+            Id="0x000010A6" Type="3" Enable="true" Timeout="100" Target="canoe,alor_interposer,whale" Fps="90, 120, 144, 165, 180, 240"
             Resources="0x40C00000, 0x2, 0x41000000, 4, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000,
                        0x40808000, 600000, 0x40808200, 800000,
@@ -1225,7 +1225,7 @@
                        0x41848000, 0xE3C88 , 0x41000000, 4, 0x41000200, 0, 0x40C78000, 51, 0x40C7C000, 35" />
 
         <Config
-            Id="0x000010A6" Type="3" Enable="true" Timeout="100" Target="alor" Fps="120, 144, 180, 240"
+            Id="0x000010A6" Type="3" Enable="true" Timeout="100" Target="alor" Fps="120, 144, 165, 180, 240"
             Resources="0x40C00000, 2, 0x4080C000, 1401600, 0x40808000, 1036800, 0x40814000, 902400,
                        0x41848000, 0xE3C88 , 0x41000000, 4, 0x41000200, 0, 0x40C78000, 51, 0x40C7C000, 35,
                        0x43C74000, 0x005F0055, 0x43C78000, 0x005F0055, 0x43C7C000, 0x005F0055, 0x43C80000, 0x005F0055" />
@@ -1306,7 +1306,7 @@
 
         <!-- Type=1 Heavy Drags, 144 and higher FPS -->
         <Config
-            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="canoe,alor_interposer,whale" Fps="144,180,240"
+            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="canoe,alor_interposer,whale" Fps="144, 165,180,240"
             Resources="0x4080C000, 1300000, 0x4080C200, 1300000,
                        0x40C00000, 0x2, 0x40C74000, 0xFF, 0x40408000, 0x63,
                        0x41000000, 6, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 2, 0x43C74000, 0x0023000A, 0x43C78000, 0x0023000A, 0x43C7C000, 0x0023000A, 0x43C80000, 0x0023000A,
@@ -1357,7 +1357,7 @@
         <!-- MPCTLV3_SCHED_LEGACY_FREQ_LEVELS PRIME -->
         <!-- Type 1 Heavy Drags -->
         <Config
-             Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="alor" Fps="120, 144, 180, 240"
+             Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="alor" Fps="120, 144, 165, 180, 240"
              Resources="0x4080C000, 2361600, 0x4080C200, 1440000,
                         0x40808000, 2188000, 0x40808200, 1248000,
                         0x40814000, 1900000, 0x40814200, 806400,
@@ -1429,7 +1429,7 @@
 
         <!-- Type 2 Medium Drags, 144 and higher FPS -->
         <Config
-            Id="0x00001087" Type="2" Enable="true" Timeout="0" Target="canoe,alor_interposer,whale" Fps="144,180,240"
+            Id="0x00001087" Type="2" Enable="true" Timeout="0" Target="canoe,alor_interposer,whale" Fps="144, 165,180,240"
             Resources="0x4080C000, 1000000, 0x4080C200, 1000000,
                        0x40C00000, 2, 0x40C74000, 0xFF, 0x40408000, 0x63,
                        0x41000000, 6, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1, 0x43C74000, 0x0023000A, 0x43C78000, 0x0023000A, 0x43C7C000, 0x0023000A, 0x43C80000, 0x0023000A,
@@ -1455,7 +1455,7 @@
                        0x40814000, 806400, 0x40814200, 806400, 0x41000000, 6, 0x41000200, 0, 0x40C78000,
                        51, 0x40C7C000, 35" />
         <Config
-            Id="0x00001087" Type="2" Enable="true" Timeout="0" Target="alor" Fps="120, 144, 180, 240"
+            Id="0x00001087" Type="2" Enable="true" Timeout="0" Target="alor" Fps="120, 144, 165, 180, 240"
             Resources="0x40C00000, 2, 0x4080C000, 1401600, 0x4080C200, 1017000,
                        0x40808000, 1401600, 0x40808200, 1017000,
                        0x40814000, 902400, 0x40814200, 806400,
@@ -1480,7 +1480,7 @@
         <!-- MPCTLV3_ZONE_MAX_UTIL_PCT, NumOfValues, Freq, Percent -->
         <!-- Type 3 Light Drags: 120 and higher FPS -->
         <Config
-            Id="0x00001087" Type="3" Enable="true" Timeout="0" Target="canoe,alor_interposer,whale" Fps="120,144,180,240"
+            Id="0x00001087" Type="3" Enable="true" Timeout="0" Target="canoe,alor_interposer,whale" Fps="120,144, 165,180,240"
             Resources="0x40C78000, 0, 0x40C7C000, 0, 0x40C00000, 2, 0x41000000, 4,
             0x6081C000, 2, 2611200, 80" />
 
